@@ -1,9 +1,5 @@
 # Welcome to the Medha-AI 
 
-## # Medha-AI
-
-***
-
 This repository created to democratize Machine Learning and Artificial Intelligence Knowledge .  I will provide the following on a weekly basis to build expertise of Machine Learning and Artificial Intelligence.  
 
 * Source Code snippets
