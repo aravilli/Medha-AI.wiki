@@ -22,4 +22,4 @@ Understand Supervised learning, Support Vector Machine Algorithm to classify dig
 
 Early Prediction of Sepsis from Clinical Data -- the PhysioNet Computing in Cardiology Challenge 2019 https://physionet.org/content/challenge-2019/1.0.0/
 
-Try to download the data-set provided by the PhysioNet and use any one of the supervised machine learning algorithm ( SVM, RF, Logistic Regression etc ) and predict whether the ICU patient will be classified as Sepsis or not.
+Try to download the data-set provided by the PhysioNet and use any one of the supervised machine learning algorithm ( SVM, RF, Logistic Regression etc ) or used any deep learning ( if you are already mastered ML)algorithms  and predict whether the ICU patient will be classified as Sepsis or not.
